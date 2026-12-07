@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lab16-NaumovaK")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f27977621fa6cc1abef969504c696d4ca7a3a8b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+02cdfd32b3a3ad042f4559a05648890b504c8b92")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lab16-NaumovaK")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lab16-NaumovaK")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
