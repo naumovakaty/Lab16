@@ -36,11 +36,13 @@ int[] points = { 4, 7, 2, 9, 5 };
 
 for (int i = 0; i < points.Length; i++)
 {
-    if (points[i] < 10)
+    if (points[i] < 10){
+        points[i] = points[i] + 1;
+    }
 }
 
 foreach (int point in points) {
-    Console.WriteLine ? (point);
+    Console.WriteLine (point);
 }
 
 
